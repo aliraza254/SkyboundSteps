@@ -1,0 +1,68 @@
+{
+  "name": "SkyboundSteps",
+  "servePort": 34872,
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": false,
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": false,
+      "SkyboundSteps": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": false,
+        "Shared": {
+          "$path": "src/ReplicatedStorage/Shared",
+          "$ignoreUnknownInstances": false
+        },
+        "Remotes": {
+          "$className": "Folder",
+          "$ignoreUnknownInstances": false,
+          "ProgressUpdated": {
+            "$className": "RemoteEvent"
+          },
+          "CheckpointReached": {
+            "$className": "RemoteEvent"
+          },
+          "RunCompleted": {
+            "$className": "RemoteEvent"
+          },
+          "RequestRespawn": {
+            "$className": "RemoteEvent"
+          }
+        }
+      }
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": false,
+      "SkyboundSteps": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": false,
+        "MapBuilder": {
+          "$path": "src/ServerScriptService/MapBuilder.lua"
+        },
+        "Services": {
+          "$path": "src/ServerScriptService/Services",
+          "$ignoreUnknownInstances": false
+        }
+      },
+      "SkyboundBootstrap": {
+        "$path": "src/ServerScriptService/SkyboundBootstrap.server.lua"
+      }
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": false,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": false,
+        "SkyboundClient": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/SkyboundClient.client.lua"
+        }
+      }
+    }
+  }
+}
